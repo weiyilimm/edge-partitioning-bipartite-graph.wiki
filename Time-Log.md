@@ -54,8 +54,8 @@
 ### 4 Nov 2021
 * *0.5 hours* Meet Supervisor 
 ### 6 Nov 2021
-* *2.5 hours* Fix bug in Professor Sofiat's script
-* *1.5 hours* Fix bug in mine's script
+* *2.5 hours* Fix bug in Professor Sofiat's script (Hocropcraft algorithm should be called before adding y_to_x into the graph dictionary)
+* *1.5 hours* Fix bug in mine's script (while loop have to break if either one of the label method return false instead of both return false)
 
 ## Week 8
 ### 11 Nov 2021
