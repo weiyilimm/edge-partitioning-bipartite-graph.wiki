@@ -169,9 +169,12 @@
 * *2 hours* Learn d3.js 
 ### 10 Feb 2022
 * *1.5 hours* Implement function to convert JSON into the dataset (nodes and edges)
-* *4 hours* Create nodes, edges, text with the designs (colours, sizes, stroke)
+* *3 hours* Create nodes with the designs (colours, sizes, stroke)
 * *0.5 hours* Experimenting with the spacing between nodes 
-
+### 11 Feb 2022
+* *1 hour* Learn the filter function in d3.js
+* *3 hours* Create edges with designs (colours, sizes, stroke)
+* *1 hour* Create text in the node with designs (positions, colours, font sizes)
 
 
 ## Week 19
