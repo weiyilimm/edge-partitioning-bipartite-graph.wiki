@@ -14,14 +14,24 @@
 ### 1 Oct 2021
 * *0.5 hour* Meet Supervisor 
 * *2 hours* Read Thesis Paper
+### 2 Oct 2021
+* *1 hour* Revise Thesis Paper
 
 ## Week 3
 ### 7 Oct 2021
 * *0.5 hour* Meet Supervisor 
+* *2 hours* Understand Perfect Matching algorithm
+### 8 Oct 2021
+* *3 hours* Implement Perfect Matching algorithm in python
 
 ## Week 4
 ### 14 Oct 2021
 * *0.5 hour* Meet Supervisor 
+* *3 hours* Understand Imperfect Matching algorithm
+
+### 15 Oct 2021
+* *2 hours* Read Costa Research Paper 
+* *2.5 hours* Implement Imperfect Matching algorithm
 
 ## Week 5
 ### 21 Oct 2021
@@ -50,6 +60,14 @@
 ## Week 11
 ### 2 Dec 2021
 * *0.5 hour* Meet Supervisor 
+
+## Week 12
+### 10 Dec 2021
+* *0.5 hour* Meet Supervisor 
+
+## Week 13
+### 17 Dec 2021
+* *1.5 hours* Write status report
 
 
 
