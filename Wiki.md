@@ -35,11 +35,21 @@
 
 ## Week 5
 ### 21 Oct 2021
-* *0.5 hour* Meet Supervisor 
+* *0.5 hour* Meet Supervisor
+* *2 hours* Merge both perfect and imperfect matching algorithms
+### 23 Oct 2021
+* *1.5 hours* Fix bugs for imperfect matching
 
 ## Week 6
 ### 28 Oct 2021
 * *0.5 hour* Meet Supervisor 
+* *2 hours* Create bipartite graph generator 
+### 30 Oct 2021
+* *3.5 hours* Create bipartite graph generator
+* *1 hour* implement testing between Professor Sofiat's script and mine
+* *2.5 hours* fix a bug in Professor Sofiat's script
+### 31 Oct 2021
+* *1 hour* fix a bug in mine's script
 
 ## Week 7
 ### 4 Nov 2021
@@ -62,7 +72,7 @@
 * *0.5 hour* Meet Supervisor 
 
 ## Week 12
-### 10 Dec 2021
+### 9 Dec 2021
 * *0.5 hour* Meet Supervisor 
 
 ## Week 13
