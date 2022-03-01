@@ -96,5 +96,38 @@
 ### 16 Dec 2021
 * *1.5 hours* Write status report
 
+## Week 14
+### 10 Jan 2022
+* *0.5 hours* Meet Supervisor 
+
+## Week 15
+### 17 Jan 2022
+* *0.5 hours* Meet Supervisor 
+
+## Week 16
+### 24 Jan 2022
+* *0.5 hours* Meet Supervisor 
+
+## Week 17
+### 31 Jan 2022
+* *0.5 hours* Meet Supervisor 
+
+## Week 18
+### 7 Feb 2022
+* *0.5 hours* Meet Supervisor 
+
+## Week 19
+### 14 Feb 2022
+
+## Week 20
+### 21 Feb 2022
+* *0.5 hours* Meet Supervisor 
+
+## Week 21
+### 28 Feb 2022
+* *0.5 hours* Meet Supervisor 
+
+
+
 
 
