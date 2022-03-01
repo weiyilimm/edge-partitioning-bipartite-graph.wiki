@@ -88,7 +88,7 @@
 * *0.5 hour* Meet Supervisor 
 
 ## Week 13
-### 17 Dec 2021
+### 16 Dec 2021
 * *1.5 hours* Write status report
 
 
