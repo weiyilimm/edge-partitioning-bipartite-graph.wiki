@@ -152,19 +152,23 @@
 ### 7 Feb 2022
 * *0.5 hours* Meet Supervisor 
 * *1 hour* Research how to create a bipartite graph on Javascript
-* *3 hours* Create learn.js page (including dropdowns, onclick functions, the explanation text, change text-fonts)
+* *2.5 hours* Create learn.js page (including dropdowns, onclick functions, the explanation text, change text-fonts)
 * *1.5 hours* Populate the value of edges in the dropdown based on the constraint of
    number of vertices
 * *2 hours* Change the user input into JSON and modify the post request to post the JSON to the server
 * *0.5 hours* Implement code to take in three arguments (number of left, right vertices, edges) into the algorithm.py
 * *1 hour* Learn and create how to show and hide the component 
 * *1 hour* Learn react state and set state
-* *1 hour* Fix button opacity bug that does not work after deployment (opacity 0.7 instead of 70% it is a react bug)
-* *1 hour* Fix page not responsive in mobile
+### 8 Feb 2022
 
+* *1 hour* Fix page not responsive in mobile
+* *1 hour* Learn how to pass parameters to the function in React
 
 ## Week 19
-### 14 Feb 2022
+### 15 Feb 2022
+
+### 17 Feb 2022
+* *1 hour* Fix button opacity bug that does not work after deployment (opacity 0.7 instead of 70% it is a react bug)
 
 ## Week 20
 ### 21 Feb 2022
