@@ -126,10 +126,21 @@
 * *0.5 hours* Add Heroku post-build onto the package.json script tag (wasn't familiar with how React works and found out run build was needed for deployment)
 * *0.5 hours* Create yml file for continuous deployment
 * *1.5 hours* Change yml command multiple times to fix workflow 
+### 26 Jan 2022
+* *0.5 hours* Research on how to send user input (A JSON string) to server 
+* *1 hour* Implement Axios to take in user input from FrontEnd to Server
+* *0.5 hours* Implement parameter in the Express.js server and parse it to the arguments in algorithm.py
+* *1 hour* Find different solutions to get back the data from server to front end but because Fetch does not work
+* *1 hour* Implement a response consisting of the output of the python when a post request is sent from frontend to backend
+* *1 hour* Convert user input (JSON string) into the dictionary in Python (spent a lot of time to find the solution)
 
 ## Week 17
 ### 31 Jan 2022
 * *0.5 hours* Meet Supervisor 
+### 2 Jan 2022
+* *1 hour* Research about other similar websites such as previous year project, VisualAlgo and Hopcroft-Karp visualisation online
+* *3.5 hours* Recreate Figma prototype (because objective changed)
+
 
 ## Week 18
 ### 7 Feb 2022
