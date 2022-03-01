@@ -92,21 +92,40 @@
 ### 9 Dec 2021
 * *0.5 hours* Meet Supervisor 
 
+
 ## Week 13
 ### 16 Dec 2021
 * *1.5 hours* Write status report
+* *1 hour* Research react App and create using Node.js
 
 ## Week 14
 ### 10 Jan 2022
 * *0.5 hours* Meet Supervisor 
 
+
 ## Week 15
 ### 17 Jan 2022
 * *0.5 hours* Meet Supervisor 
+### 18 Jan 2022
+* *1 hour* Research on how to create a server in Javascript, and found `Express.js`
+* *1 hour* Compare Flask vs Django vs Express.js
+* *3 hours* Read several tutorial articles about Express.js and create a working server that can run python script and send the output to the FrontEnd
+
+### 17 Jan 2022
+* *0.5 hours* Convert the output of the algorithm.py from set to JSON 
+* *0.5 hours* Google about why is the server not working, and find out that it is because of the path of python
+* *1 hour* Create fetch function to take in the response and parse into JSON using a for loop
 
 ## Week 16
 ### 24 Jan 2022
 * *0.5 hours* Meet Supervisor 
+* *0.5 hours* Restructure react and node.js folder 
+* *0.5 hours* Create an application on Heroku
+* *1 hour* Research on how to deploy onto Heroku
+* *1 hour* Fix dependencies issue by using a procfile and requirements.txt (install gunicorn)
+* *0.5 hours* Add Heroku post-build onto the package.json script tag (wasn't familiar with how React works and found out run build was needed for deployment)
+* *0.5 hours* Create yml file for continuous deployment
+* *1.5 hours* Change yml command multiple times to fix workflow 
 
 ## Week 17
 ### 31 Jan 2022
