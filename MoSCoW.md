@@ -2,12 +2,13 @@
 
 ## Must Have
  - [x] An edge partitioning algorithm written in Python
- - [x] A bipartite graph (nodes and edges)
+ - [x] A bipartite graph (nodes and edges) to visualise the algorithm
  - [x] An introduction about the algorithm
  - [x] A responsive navbar
- - [x] Dropdowns of number of left, right vertices and edges for user (user input)
+ - [x] Dropdowns of number of left, right vertices and edges for the user (user input)
  - [x] An easy flow to follow along and learn e.g. previous and next button
  - [x] Mobile responsive 
+ - [x] Two flows of visualisation (Perfect matching, Imperfect Matching)
 
 
 ## Should Have
