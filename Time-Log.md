@@ -101,7 +101,8 @@
 ## Week 14
 ### 10 Jan 2022
 * *0.5 hours* Meet Supervisor 
-
+* *3 hours* Google about React and Watch 4 youtube videos 
+* *1 hour* Create simple home page
 
 ## Week 15
 ### 17 Jan 2022
@@ -138,13 +139,18 @@
 ### 31 Jan 2022
 * *0.5 hours* Meet Supervisor 
 ### 2 Jan 2022
-* *1 hour* Research about other similar websites such as previous year project, VisualAlgo and Hopcroft-Karp visualisation online
+* *1 hour* Research about other similar websites such as the previous year's project, VisualAlgo and Hopcroft-Karp visualisation online
 * *3.5 hours* Recreate Figma prototype (because objective changed)
-
+### 3 Jan 2022
+* *0.5 hours* Fix SCC bug in algorithm.py
+* *3 hours* Implement main page (navbar, png graph picture, buttons)
+* *1 hour* Download bootstrap and research about how it works (especially grid)
+* *2 hours* Google more about CSS (margin, padding, positions, grid)
 
 ## Week 18
 ### 7 Feb 2022
 * *0.5 hours* Meet Supervisor 
+
 
 ## Week 19
 ### 14 Feb 2022
