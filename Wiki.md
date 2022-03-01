@@ -80,6 +80,7 @@
 ## Week 10
 ### 25 Nov 2021
 * *0.5 hours* Meet Supervisor 
+* *0.5 hours* Change prototype on Figma
 
 ## Week 11
 ### 2 Dec 2021
