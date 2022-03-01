@@ -176,7 +176,7 @@
 * *1 hour* Learn the filter function in d3.js
 * *3 hours* Create edges with designs (colours, sizes, stroke)
 * *1 hour* Create text in the node with designs (positions, colours, font sizes)
-
+* *0.5 hours* Fix learn button navigate to wrong link because of the path
 
 ## Week 19
 ### 15 Feb 2022
@@ -187,18 +187,54 @@
 * *0.5 hours* Think how to navigate between steps
 * *1 hour* Find how to pass data between components in Javascript
 * *2 hours* Create local storage to store data in one component and get the data from the other
-* *2 hours* Create local storage to store data in one component and get the data from the other
-
+* *3 hours* Fix that component always get the old data from local storage (by navigating new page)
+### 16 Feb 2022
+* *1.5 hours* Create a new learn page because of the local storage issue
+* *1 hour* Create count steps when button click for moving to prev and next steps
+* *0.5 hours* Create button disabled feature
+* *1.5 hours* Modify the algorithm.py - change the matching variable to set and pass into the single output
+* *0.5 hours* Modify the learn.js - store matching in local storage when a request is posted
 
 ### 17 Feb 2022
 * *1 hour* Fix button opacity bug that does not work after deployment (opacity 0.7 instead of 70% it is a react bug)
+* *3.5 hours* Create a `matching` parameter in graph.js and loop through it to get source and target nodes, and create highlight the matching edge in the graph by checking conditions
 
 ## Week 20
 ### 21 Feb 2022
 * *0.5 hours* Meet Supervisor 
 
+### 27 Feb 2022
+* *2.5 hours* Create highlight box for exposed vertices
+* *1 hour* Insert title and description meta tags and try looking into SEO from a few articles on google
+* *0.5 hours* Create a new 192x192 logo into the index.html 
+
+
 ## Week 21
 ### 28 Feb 2022
+* *0.5 hours* Meet Supervisor 
+* *1 hour* Change the DM sets colour according to the legend (suggested by Professor Sofiat)
+
+### 1 Mar 2022
+* *0.5 hours* Upload MoSCoW into github wiki
+* *1 hour* Minify React Code
+* *1.5 hour* Fix Heroku pipeline failed due to ahead of commits
+* *1 hour* Look into the ethic checklist 
+* *1 hour* Research on how to create a questionnaire
+
+## Week 22
+### 4 Mar 2022
+* *0.5 hours* Meet Supervisor 
+
+## Week 23
+### 11 Mar 2022
+* *0.5 hours* Meet Supervisor 
+
+## Week 24
+### 18 Mar 2022
+* *0.5 hours* Meet Supervisor 
+
+## Week 25
+### 25 Mar 2022
 * *0.5 hours* Meet Supervisor 
 
 
