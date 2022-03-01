@@ -20,10 +20,11 @@
  - [x] Hover effect on the graph node to highlight its edges
  - [x] Hover effect on the legend to highlight edges and nodes
  - [x] Hover effect on the legend to highlight edges and nodes
- 
+ - [ ] Interactive scroll animation
 
 ## Will not have
  - [ ] Pseudocode of the main algorithm
  - [ ] An about page
  - [ ] A support page
+
 
