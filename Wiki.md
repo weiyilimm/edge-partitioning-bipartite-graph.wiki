@@ -14,6 +14,7 @@
 ### 1 Oct 2021
 * *0.5 hour* Meet Supervisor 
 * *2 hours* Read Thesis Paper
+* *0.5 hour* Watch youtube about bipartite graph
 ### 2 Oct 2021
 * *1 hour* Revise Thesis Paper
 
@@ -31,7 +32,8 @@
 
 ### 15 Oct 2021
 * *2 hours* Read Costa Research Paper 
-* *2.5 hours* Implement Imperfect Matching algorithm
+* *0.5 hour* Research Strongly Connected Components on google and try to understand
+* *4.5 hours* Implement Imperfect Matching algorithm
 
 ## Week 5
 ### 21 Oct 2021
