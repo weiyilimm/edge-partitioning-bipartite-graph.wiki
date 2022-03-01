@@ -86,6 +86,7 @@
 ## Week 11
 ### 2 Dec 2021
 * *0.5 hours* Meet Supervisor 
+* *2 hours* Look into other algorithm visualisation projects
 
 ## Week 12
 ### 9 Dec 2021
