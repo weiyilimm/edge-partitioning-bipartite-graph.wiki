@@ -23,7 +23,7 @@
  - [ ] Interactive scroll animation
 
 ## Will not have
- - [ ] Pseudocode of the main algorithm
+ - [ ] A complete pseudocode
  - [ ] An about page
  - [ ] A support page
 
