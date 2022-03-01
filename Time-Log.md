@@ -128,10 +128,10 @@
 * *0.5 hours* Create yml file for continuous deployment
 * *1.5 hours* Change yml command multiple times to fix workflow 
 ### 26 Jan 2022
-* *0.5 hours* Research on how to send user input (A JSON string) to server 
+* *0.5 hours* Research on how to send user input (A JSON string) to the server 
 * *1 hour* Implement Axios to take in user input from FrontEnd to Server
 * *0.5 hours* Implement parameter in the Express.js server and parse it to the arguments in algorithm.py
-* *1 hour* Find different solutions to get back the data from server to front end but because Fetch does not work
+* *1 hour* Find different solutions to get back the data from server to front end, but because Fetch does not work
 * *1 hour* Implement a response consisting of the output of the python when a post request is sent from frontend to backend
 * *1 hour* Convert user input (JSON string) into the dictionary in Python (spent a lot of time to find the solution)
 
@@ -146,10 +146,21 @@
 * *3 hours* Implement main page (navbar, png graph picture, buttons)
 * *1 hour* Download bootstrap and research about how it works (especially grid)
 * *2 hours* Google more about CSS (margin, padding, positions, grid)
+* *1 hour* Create react-router to navigate through a different page
 
 ## Week 18
 ### 7 Feb 2022
 * *0.5 hours* Meet Supervisor 
+* *1 hour* Research how to create a bipartite graph on Javascript
+* *3 hours* Create learn.js page (including dropdowns, onclick functions, the explanation text, change text-fonts)
+* *1.5 hours* Populate the value of edges in the dropdown based on the constraint of
+   number of vertices
+* *2 hours* Change the user input into JSON and modify the post request to post the JSON to the server
+* *0.5 hours* Implement code to take in three arguments (number of left, right vertices, edges) into the algorithm.py
+* *1 hour* Learn and create how to show and hide the component 
+* *1 hour* Learn react state and set state
+* *1 hour* Fix button opacity bug that does not work after deployment (opacity 0.7 instead of 70% it is a react bug)
+* *1 hour* Fix page not responsive in mobile
 
 
 ## Week 19
