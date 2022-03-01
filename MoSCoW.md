@@ -24,7 +24,4 @@
 
 ## Will not have
  - [ ] A complete pseudocode
- - [ ] An about page
- - [ ] A support page
-
 
