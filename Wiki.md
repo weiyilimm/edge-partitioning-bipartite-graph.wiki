@@ -47,17 +47,20 @@
 ### 30 Oct 2021
 * *3.5 hours* Create bipartite graph generator
 * *1 hour* implement testing between Professor Sofiat's script and mine
-* *2.5 hours* fix a bug in Professor Sofiat's script
-### 31 Oct 2021
-* *1 hour* fix a bug in mine's script
 
 ## Week 7
 ### 4 Nov 2021
 * *0.5 hour* Meet Supervisor 
+### 6 Nov 2021
+* *2.5 hour* Fix bug in Professor Sofiat's script
+* *1.5 hour* Fix bug in mine's script
 
 ## Week 8
 ### 11 Nov 2021
 * *0.5 hour* Meet Supervisor 
+### 12 Nov 2021
+* *2.5 hours* Create persona and scenarios 
+* *1.5 hours* Create MVP using MoSCoW
 
 ## Week 9
 ### 18 Nov 2021
