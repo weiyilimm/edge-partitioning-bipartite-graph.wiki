@@ -65,6 +65,15 @@
 ## Week 9
 ### 18 Nov 2021
 * *0.5 hour* Meet Supervisor 
+* *2 hours* Create prototype on Figma
+### 19 Nov 2021
+* *2 hours* Fix bugs on the script (y_to_x graphs are implemented wrongly)
+* *0.5 hour* Compare the execution time between two scripts 
+### 23 Nov 2021
+* *0.5 hour* Try to push to github
+* *0.5 hour* Write back timelog because accidentally ran `git clean -df` and every files are gone 
+* *1 hour* Write back persona and scenario because accidentally ran `git clean -df` and every files are gone 
+* *5 hours* Write back algorithm because accidentally ran `git clean -df` and every files are gone 
 
 ## Week 10
 ### 25 Nov 2021
