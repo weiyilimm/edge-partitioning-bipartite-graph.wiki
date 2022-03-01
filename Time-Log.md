@@ -152,7 +152,7 @@
 ### 7 Feb 2022
 * *0.5 hours* Meet Supervisor 
 * *1 hour* Research how to create a bipartite graph on Javascript
-* *2.5 hours* Create learn.js page (including dropdowns, onclick functions, the explanation text, change text-fonts)
+* *2 hours* Create learn.js page (including dropdowns, onclick functions, change text-fonts)
 * *1.5 hours* Populate the value of edges in the dropdown based on the constraint of
    number of vertices
 * *2 hours* Change the user input into JSON and modify the post request to post the JSON to the server
@@ -163,6 +163,7 @@
 * *2 hours* Research how to create a bipartite graph on Javascript
 * *1 hour* Fix page not responsive in mobile
 * *1 hour* Learn how to pass parameters to the function in React
+* *0.5 hours* Adjust the learn page div padding and margin to make it looks nicer 
 ### 9 Feb 2022
 * *3 hours* Design and create an introduction about the algorithm and examples
 * *1 hour* Research how to create a bipartite graph on Javascript
@@ -179,6 +180,15 @@
 
 ## Week 19
 ### 15 Feb 2022
+* *2.5 hours* Create legends for partitioned edges in the bipartite graph 
+* *3 hours* Create hover effect on the legend to highlight the edge of the partitioned set
+* *1.5 hours* Design and insert the explanation onto the learn page
+### 15 Feb 2022
+* *0.5 hours* Think how to navigate between steps
+* *1 hour* Find how to pass data between components in Javascript
+* *2 hours* Create local storage to store data in one component and get the data from the other
+* *2 hours* Create local storage to store data in one component and get the data from the other
+
 
 ### 17 Feb 2022
 * *1 hour* Fix button opacity bug that does not work after deployment (opacity 0.7 instead of 70% it is a react bug)
