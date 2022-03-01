@@ -23,3 +23,6 @@
 
 ## Will not have
  - [ ] Pseudocode of the main algorithm
+ - [ ] An about page
+ - [ ] A support page
+
