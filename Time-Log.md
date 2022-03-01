@@ -168,7 +168,7 @@
 * *1 hour* Research how to create a bipartite graph on Javascript
 * *2 hours* Learn d3.js 
 ### 10 Feb 2022
-* *1.5 hours* Implement function to convert JSON into dataset (nodes and edges)
+* *1.5 hours* Implement function to convert JSON into the dataset (nodes and edges)
 * *4 hours* Create nodes, edges, text with the designs (colours, sizes, stroke)
 * *0.5 hours* Experimenting with the spacing between nodes 
 
