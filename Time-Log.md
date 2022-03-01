@@ -138,10 +138,10 @@
 ## Week 17
 ### 31 Jan 2022
 * *0.5 hours* Meet Supervisor 
-### 2 Jan 2022
+### 2 Feb 2022
 * *1 hour* Research about other similar websites such as the previous year's project, VisualAlgo and Hopcroft-Karp visualisation online
 * *3.5 hours* Recreate Figma prototype (because objective changed)
-### 3 Jan 2022
+### 3 Feb 2022
 * *0.5 hours* Fix SCC bug in algorithm.py
 * *3 hours* Implement main page (navbar, png graph picture, buttons)
 * *1 hour* Download bootstrap and research about how it works (especially grid)
@@ -160,9 +160,19 @@
 * *1 hour* Learn and create how to show and hide the component 
 * *1 hour* Learn react state and set state
 ### 8 Feb 2022
-
+* *2 hours* Research how to create a bipartite graph on Javascript
 * *1 hour* Fix page not responsive in mobile
 * *1 hour* Learn how to pass parameters to the function in React
+### 9 Feb 2022
+* *3 hours* Design and create an introduction about the algorithm and examples
+* *1 hour* Research how to create a bipartite graph on Javascript
+* *2 hours* Learn d3.js 
+### 10 Feb 2022
+* *1.5 hours* Implement function to convert JSON into dataset (nodes and edges)
+* *4 hours* Create nodes, edges, text with the designs (colours, sizes, stroke)
+* *0.5 hours* Experimenting with the spacing between nodes 
+
+
 
 ## Week 19
 ### 15 Feb 2022
