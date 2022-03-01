@@ -1,6 +1,8 @@
 # MoSCoW
 
 ## Must Have
+ - [x] An edge partitioning algorithm written in Python
+
 
 ## Should Have
 
