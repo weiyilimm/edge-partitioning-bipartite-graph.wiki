@@ -22,4 +22,4 @@
  
 
 ## Will not have
- - [] Pseudocode of the main algorithm
+ - [ ] Pseudocode of the main algorithm
