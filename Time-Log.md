@@ -34,12 +34,15 @@
 ### 15 Oct 2021
 * *2 hours* Read Costa Research Paper 
 * *0.5 hours* Research Strongly Connected Components on google and try to understand
-* *4.5 hours* Implement Imperfect Matching algorithm
+* *3 hours* Implement Imperfect Matching algorithm
+
+### 16 Oct 2021
+* *3.5 hours* Continue implement Imperfect Matching algorithm
 
 ## Week 5
 ### 21 Oct 2021
 * *0.5 hours* Meet Supervisor
-* *2 hours* Merge both perfect and imperfect matching algorithms
+* *2.5 hours* Merge both perfect and imperfect matching algorithms
 ### 23 Oct 2021
 * *1.5 hours* Fix bugs for imperfect matching
 
@@ -48,12 +51,15 @@
 * *0.5 hours* Meet Supervisor 
 * *2 hours* Create bipartite graph generator 
 ### 30 Oct 2021
-* *3.5 hours* Create bipartite graph generator
-* *1 hour* implement testing between Professor Sofiat's script and mine
+* *2.5 hours* Create bipartite graph generator
+### 31 Oct 2021
+* *4 hours* Create random bipartite graph generator
 
 ## Week 7
 ### 4 Nov 2021
 * *0.5 hours* Meet Supervisor 
+### 5 Nov 2021
+* *2 hours* implement testing between Professor Sofiat's script and mine
 ### 6 Nov 2021
 * *2.5 hours* Fix bug in Professor Sofiat's script (Hocropcraft algorithm should be called before adding y_to_x into the graph dictionary)
 * *1.5 hours* Fix bug in mine's script (while loop have to break if either one of the label method return false instead of both return false)
@@ -62,20 +68,21 @@
 ### 11 Nov 2021
 * *0.5 hours* Meet Supervisor 
 ### 12 Nov 2021
-* *2.5 hours* Create persona and scenarios 
+* *3 hours* Create persona and scenarios 
 * *1.5 hours* Create MVP using MoSCoW
 
 ## Week 9
 ### 18 Nov 2021
 * *0.5 hours* Meet Supervisor 
-* *2 hours* Create prototype on Figma
+* *2.5 hours* Create prototype on Figma
 ### 19 Nov 2021
 * *2 hours* Fix bugs on the script (y_to_x graphs are implemented wrongly)
-* *0.5 hours* Compare the execution time between two scripts 
+* *1 hour* Compare the execution time between two scripts 
 ### 23 Nov 2021
 * *0.5 hours* Try to push to github
 * *0.5 hours* Write back timelog because accidentally ran `git clean -df` and every files are gone 
-* *1 hour* Write back persona and scenario because accidentally ran `git clean -df` and every files are gone 
+* *1.5 hour* Write back persona and scenario because accidentally ran `git clean -df` and every files are gone 
+* *0.5 hour* Write back MoSCoW
 * *5 hours* Write back algorithm because accidentally ran `git clean -df` and every files are gone 
 
 ## Week 10
@@ -87,7 +94,7 @@
 ## Week 11
 ### 2 Dec 2021
 * *0.5 hours* Meet Supervisor 
-* *2 hours* Look into other algorithm visualisation projects
+* *2.5 hours* Look into other algorithm visualisation projects
 
 ## Week 12
 ### 9 Dec 2021
@@ -124,7 +131,7 @@
 * *0.5 hours* Restructure react and node.js folder 
 * *0.5 hours* Create an application on Heroku
 * *1 hour* Research on how to deploy onto Heroku
-* *1 hour* Fix dependencies issue by using a procfile and requirements.txt (install gunicorn)
+* *2 hours* Fix dependencies issue by using a procfile and requirements.txt (install gunicorn)
 * *0.5 hours* Add Heroku post-build onto the package.json script tag (wasn't familiar with how React works and found out run build was needed for deployment)
 * *0.5 hours* Create yml file for continuous deployment
 * *1.5 hours* Change yml command multiple times to fix workflow 
@@ -211,7 +218,7 @@
 ### 20 Feb 2022
 * *1 hour* Insert step 7,8,9 text (and set step count) of perfect matching
 * *1.5 hours* Create EW, E0, E1 graphs in graph.js
-* *1 hour* Experiment arrow left and right to trigger the button or function (doesn't work)
+* *1.5 hours* Experiment arrow left and right to trigger the button or function (doesn't work)
 
 ## Week 20
 ### 21 Feb 2022
@@ -223,7 +230,7 @@
 * *1 hour* = Create footer 
 ### 23 Feb 2022
 * *2 hours* Insert `<a>` tag in word to let people navigate to the research paper (spent quite some time to find how to parse HTML tag in a string and ended up can change the string into `<div>` tag)
-* *0.5 hours* Move the legend position slightly above 
+* *1 hour* Move the legend position slightly above 
 ### 24 Feb 2022
 * *1.5 hours* = Create icon for title and nav bar
 * *1 hour* = Fix button and graph height position (including research about sticky, multiple trial and error to test the best position)
@@ -243,7 +250,7 @@
 * *3.5 hours* = Implement step 10 to 15 in Imperfect matching
 
 ### 27 Feb 2022
-* *1.5 hours* Create highlight box for exposed vertices
+* *2 hours* Create highlight box for exposed vertices
 * *1 hour* Insert title and description meta tags and try looking into SEO from a few articles on google
 * *0.5 hours* Create a new 192x192 logo into the index.html 
 
