@@ -4,6 +4,7 @@
 * Wei Yi Lim
 * 2474554L
 * Sofiat Olaosebikan
+* 209 hours
 
 ## Week 1
 ### 20 Sep 2021
