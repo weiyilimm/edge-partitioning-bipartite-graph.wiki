@@ -21,7 +21,10 @@
  - [x] Hover effect on the legend to highlight edges and nodes
  - [x] Hover effect on the legend to highlight edges and nodes
  - [ ] Interactive scroll animation
+ - [ ] A progress bar
+
 
 ## Will not have
  - [ ] A complete pseudocode
+ - [ ] An auto-play animated graph
 
