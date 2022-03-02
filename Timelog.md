@@ -14,7 +14,7 @@
 ## Week 2
 ### 1 Oct 2021
 * *0.5 hours* Meet Supervisor 
-* *2 hours* Read Thesis Paper
+* *4 hours* Read Thesis Paper
 * *0.5 hours* Watch youtube about bipartite graph
 ### 2 Oct 2021
 * *1 hour* Revise Thesis Paper
