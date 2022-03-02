@@ -207,20 +207,44 @@
 * *0.5 hours* Modify learn page to store SCC components to local storage
 * *3 hours* Create SCC graph in graph.js 
 * *0.5 hours* Insert step 6 text (and set step count) of perfect matching
-* *0.5 hours* Insert step 6 text (and set step count) of perfect matching
+### 20 Feb 2022
+* *1 hour* Insert step 7,8,9 text (and set step count) of perfect matching
+* *1.5 hours* Create EW, E0, E1 graphs in graph.js
+* *1 hour* Experiment arrow left and right to trigger the button or function (doesn't work)
 
 ## Week 20
 ### 21 Feb 2022
 * *0.5 hours* Meet Supervisor 
+* *0.5 hours* Modify algorithm.py to take three sets of labelled vertices 
+* *2 hours* Create label text on top of the node
+### 22 Feb 2022
+* *3.5 hours* = Design and create pseudocode for labelling vertices 
+* *1 hour* = Create footer 
+### 23 Feb 2022
 * *2 hours* Insert `<a>` tag in word to let people navigate to the research paper (spent quite some time to find how to parse HTML tag in a string and ended up can change the string into `<div>` tag)
 * *0.5 hours* Move the legend position slightly above 
-
+### 24 Feb 2022
+* *1.5 hours* = Create icon for title and nav bar
+* *1 hour* = Fix button and graph height position (including research about sticky, multiple trial and error to test the best position)
+* *4.5 hours* = Create legend for DM sets 
+* *0.5 hours* = Insert step 5 text (and set step count) of Imperfect matching
+* *0.5 hours* = Create rectangle box to show hover effect
+### 25 Feb 2022
+* *1 hour* = Insert step 6, 7, 8 text (and set step count) of Imperfect matching
+* *3 hours* = Create graph for EW, E1 and Eprime (include algorithm.py modification)
+### 26 Feb 2022
+* *1 hour* = Create two flows of Imperfect matching (Step 9 and 10)
+* *2 hours* = Fix bug - the dropdown doesn't change to default after the back button is pressed 
+* *0.5 hours* = Fix react set mutated stage warning - assign value using setState instead of this.state
+* *0.5 hours* = Insert details in the learn page and add `<a>` tag in final step to indicate user go learn perfect algo
+* *0.5 hours* = Fix the height of the graph in step 9
+* *2.5 hours* = Fix variable reassign bug - use union instead of update because the update is a pointer pointing to the first variable 
+* *3.5 hours* = Implement step 10 to 15 in Imperfect matching
 
 ### 27 Feb 2022
-* *2.5 hours* Create highlight box for exposed vertices
+* *1.5 hours* Create highlight box for exposed vertices
 * *1 hour* Insert title and description meta tags and try looking into SEO from a few articles on google
 * *0.5 hours* Create a new 192x192 logo into the index.html 
-
 
 ## Week 21
 ### 28 Feb 2022
