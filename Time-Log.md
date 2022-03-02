@@ -114,7 +114,7 @@
 
 ### 17 Jan 2022
 * *0.5 hours* Convert the output of the algorithm.py from set to JSON 
-* *0.5 hours* Google about why is the server not working, and find out that it is because of the path of python
+* *0.5 hours* Google about why is the server not working, and find out that it is because of the path of Python
 * *1 hour* Create fetch function to take in the response and parse into JSON using a for loop
 
 ## Week 16
@@ -132,7 +132,7 @@
 * *1 hour* Implement Axios to take in user input from FrontEnd to Server
 * *0.5 hours* Implement parameter in the Express.js server and parse it to the arguments in algorithm.py
 * *1 hour* Find different solutions to get back the data from server to front end, but because Fetch does not work
-* *1 hour* Implement a response consisting of the output of the python when a post request is sent from frontend to backend
+* *1 hour* Implement a response consisting of the output of the Python when a post request is sent from frontend to backend
 * *1 hour* Convert user input (JSON string) into the dictionary in Python (spent a lot of time to find the solution)
 
 ## Week 17
@@ -176,7 +176,7 @@
 * *1 hour* Learn the filter function in d3.js
 * *3 hours* Create edges with designs (colours, sizes, stroke)
 * *1 hour* Create text in the node with designs (positions, colours, font sizes)
-* *0.5 hours* Fix learn button navigate to wrong link because of the path
+* *0.5 hours* Fix learn button navigate to the wrong link because of the path
 
 ## Week 19
 ### 15 Feb 2022
@@ -195,7 +195,18 @@
 * *1.5 hours* Modify the algorithm.py - change the matching variable to set and pass into the single output
 * *0.5 hours* Modify the learn.js - store matching in local storage when a request is posted
 * *1 hour* Fix button opacity bug that does not work after deployment (opacity 0.7 instead of 70% it is a react bug)
-* *3.5 hours* Create a `matching` parameter in graph.js and loop through it to get source and target nodes, and create highlight the matching edge in the graph by checking conditions
+* *3.5 hours* Create a `matching` parameter in graph.js and loop through it to get the source and target nodes, and create highlight the matching edge in the graph by checking conditions
+### 18 Feb 2022
+* *0.5 hours* Insert step 2 text (and set step count) of perfect matching
+* *0.5 hours* Insert step 3 text (and set step count) of perfect matching
+* *0.5 hours* Insert step 4 text (and set step count) of perfect matching
+* *4 hours* Create directed graph in graph.js (create arrow using SVG element with angles, colours, sizes)
+### 19 Feb 2022
+* *0.5 hours* Insert step 5 text (and set step count) of perfect matching
+* *0.5 hours* Modify python script to take the SCC components vertices 
+* *0.5 hours* Modify learn page to store SCC components to local storage
+* *3 hours* Create SCC graph in graph.js 
+
 
 ## Week 20
 ### 21 Feb 2022
@@ -216,10 +227,10 @@
 * *1 hour* Change the DM sets colour according to the legend (suggested by Professor Sofiat)
 
 ### 1 Mar 2022
-* *0.5 hours* Upload MoSCoW into github wiki
+* *0.5 hours* Upload MoSCoW into GitHub wiki
 * *1 hour* Minify React Code
 * *1.5 hour* Fix Heroku pipeline failed due to ahead of commits
-* *1 hour* Look into the ethic checklist 
+* *1 hour* Look into the ethics checklist 
 * *1 hour* Research on how to create a questionnaire
 
 ## Week 22
