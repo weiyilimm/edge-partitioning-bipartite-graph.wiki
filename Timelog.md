@@ -6,8 +6,6 @@
 * Sofiat Olaosebikan
 * 209 hours
 
-[[_TOC_]]
-
 ## Week 1
 ### 20 Sep 2021
 * *3 hours* Read the projects 
