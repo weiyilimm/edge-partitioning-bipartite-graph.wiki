@@ -206,7 +206,8 @@
 * *0.5 hours* Modify python script to take the SCC components vertices 
 * *0.5 hours* Modify learn page to store SCC components to local storage
 * *3 hours* Create SCC graph in graph.js 
-
+* *0.5 hours* Insert step 6 text (and set step count) of perfect matching
+* *0.5 hours* Insert step 6 text (and set step count) of perfect matching
 
 ## Week 20
 ### 21 Feb 2022
