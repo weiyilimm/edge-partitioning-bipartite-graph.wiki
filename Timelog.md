@@ -258,13 +258,15 @@
 ### 28 Feb 2022
 * *0.5 hours* Meet Supervisor 
 * *1 hour* Change the DM sets colour according to the legend (suggested by Professor Sofiat)
-
 ### 1 Mar 2022
 * *0.5 hours* Upload MoSCoW into GitHub wiki
 * *1 hour* Minify React Code
 * *1.5 hour* Fix Heroku pipeline failed due to ahead of commits
 * *1 hour* Look into the ethics checklist 
 * *1 hour* Research on how to create a questionnaire
+### 2 Mar 2022
+* *1 hour* Research about qualitative vs quantitative data for survey 
+* *2 hours* Write introduction survey script
 
 ## Week 22
 ### 4 Mar 2022
