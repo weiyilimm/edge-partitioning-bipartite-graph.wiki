@@ -267,7 +267,7 @@
 ### 2 Mar 2022
 * *1 hour* Research about qualitative vs quantitative data for survey 
 * *2 hours* Write introduction survey script
-* *2 hours* Design survey
+* *6 hours* Design survey
 
 ## Week 22
 ### 4 Mar 2022
