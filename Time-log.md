@@ -271,6 +271,9 @@
 ### 3 Mar 2022
 * *0.5 hours* Double check the survey
 * *2 hours* Clean some grammatical errors from the website and highlight some words
+### 4 Mar 2022
+* *1 hour* Fix SCC bug from graph.js
+* *4 hours* Rewrite the sentences in steps of perfect matching
 
 ## Week 22
 ### 4 Mar 2022
