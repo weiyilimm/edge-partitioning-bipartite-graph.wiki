@@ -274,6 +274,9 @@
 ### 4 Mar 2022
 * *1 hour* Fix SCC bug from graph.js
 * *4 hours* Rewrite the sentences in steps of perfect matching
+* *1 hour* Refactor code of algo.js
+### 5 Mar 2022
+* *5 hours* Refactor code of algo.js
 
 ## Week 22
 ### 4 Mar 2022
