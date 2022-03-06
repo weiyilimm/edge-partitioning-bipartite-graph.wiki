@@ -277,10 +277,12 @@
 * *1 hour* Refactor code of algo.js
 ### 5 Mar 2022
 * *5 hours* Refactor code of algo.js
-* *2 hours* Rewrite explanation of steps to make it more comprehensive for end user
+* *2 hours* Rewrite explanation of steps to make it more comprehensive for end-user
 ### 6 Mar 2022
 * *0.5 hours* Refactor code of graph.js
-* *2 hours* Rewrite explanation of steps to make it more comprehensive for end user
+* *2 hours* Rewrite explanation of steps to make it more comprehensive for end-user
+* *2 hours* Fix SCC bug - it only shows one SCC in the graph when there are two SCCs
+* *1 hour* Testing the algorithm.py output
 
 ## Week 22
 ### 7 Mar 2022
