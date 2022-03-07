@@ -283,6 +283,7 @@
 * *2 hours* Rewrite explanation of steps to make it more comprehensive for end-user
 * *2 hours* Fix SCC bug - it only shows one SCC in the graph when there are two SCCs
 * *1 hour* Testing the algorithm.py output
+* *1 hour* Fix grammar and spelling errors
 
 ## Week 22
 ### 7 Mar 2022
