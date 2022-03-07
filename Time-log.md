@@ -288,6 +288,9 @@
 ## Week 22
 ### 7 Mar 2022
 * *0.5 hours* Meet Supervisor 
+* *3.5 hours* Create pop up for cartesian product (research explanation, bootrap modal, design in figma)
+* *0.5 hours* Fix pop up unscrollable
+* *1.5 hours* Create pop up for SCC (include design graph in figma)
 
 ## Week 23
 ### 14 Mar 2022
