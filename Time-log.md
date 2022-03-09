@@ -288,9 +288,16 @@
 ## Week 22
 ### 7 Mar 2022
 * *0.5 hours* Meet Supervisor 
-* *3.5 hours* Create pop up for cartesian product (research explanation, bootrap modal, design in figma)
+* *3.5 hours* Create a pop up for cartesian product (research explanation, bootrap modal, design in figma)
 * *0.5 hours* Fix pop up unscrollable
 * *1.5 hours* Create pop up for SCC (include design graph in figma)
+### 8 Mar 2022
+* *2 hours* Finding friends to spread the survey 
+* *6 hours* Research and write on the motivation of bipartite graph, maximum cardinality matching and edge partitioning (include learning reference in bib of Harvard style)
+
+### 9 Mar 2022
+* *1 hour* Finding friends to spread the survey 
+* *3 hours* Research and write on the motivation of bipartite graph, maximum cardinality matching and edge partitioning (include learning reference in bib of Harvard style)
 
 ## Week 23
 ### 14 Mar 2022
