@@ -298,8 +298,9 @@
 ### 9 Mar 2022
 * *1 hour* Finding friends to spread the survey 
 * *3 hours* Research and write on the motivation of bipartite graph, maximum cardinality matching and edge partitioning (include learning reference in bib of Harvard style)
+* *2.5 hours* Watch David Manlove's lecture at St Andrews on youtube
 * *0.5 hours* Create new repo and push to github
-* *3 hours* Write pseudocode
+* *2 hours* Write pseudocode
 
 ## Week 23
 ### 14 Mar 2022
