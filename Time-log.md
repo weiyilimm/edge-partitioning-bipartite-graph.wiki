@@ -298,6 +298,7 @@
 ### 9 Mar 2022
 * *1 hour* Finding friends to spread the survey 
 * *3 hours* Research and write on the motivation of bipartite graph, maximum cardinality matching and edge partitioning (include learning reference in bib of Harvard style)
+* *3 hours* Write pseudocode
 
 ## Week 23
 ### 14 Mar 2022
