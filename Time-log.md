@@ -302,6 +302,13 @@
 * *0.5 hours* Create new repo and push to github
 * *2 hours* Write pseudocode
 
+### 10 Mar 2022
+* *7 hours* Research and write backgrounds
+### 11 Mar 2022
+* *4 hours* Write outlines and limitations
+### 12 Mar 2022
+* *7 hours* Restructure introduction and background, finish relevant work
+
 ## Week 23
 ### 14 Mar 2022
 * *0.5 hours* Meet Supervisor 
