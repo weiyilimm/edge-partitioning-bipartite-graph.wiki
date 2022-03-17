@@ -313,7 +313,7 @@
 ### 14 Mar 2022
 * *0.5 hours* Meet Supervisor 
 ### 16 Mar 2022
-* *10 hours* Research about cognitive load theory, how to write similar applications (e.g. should I include evaluation in here, should I talk about the pros and cons about the system, can related work involve like a personal opinion, how to review a product, how to find the limitations, how to link it back to the objectives, how to review without bias)
+* *10 hours* Research about cognitive load theory and instructional design, how to write similar applications (e.g. should I include evaluation in here, should I talk about the pros and cons about the system, can related work involve like a personal opinion, how to review a product, how to find the limitations, how to link it back to the objectives, how to review without bias)
 ### 17 Mar 2022
 * *2 hours* Restructure aims and objectives (because I include MVP features in here which is wrong)
 
