@@ -316,6 +316,10 @@
 * *10 hours* Research about cognitive load theory and instructional design, how to write similar applications (e.g. should I include evaluation in here, should I talk about the pros and cons about the system, can related work involve like a personal opinion, how to review a product, how to find the limitations, how to link it back to the objectives, how to review without bias)
 ### 17 Mar 2022
 * *2 hours* Restructure aims and objectives (because I include MVP features in here which is wrong)
+* *7 hours* Write relevant products
+### 18 Mar 2022
+* *2 hours* Restructure aims and objectives (because I include MVP features in here which is wrong)
+* *9 hours* Finish background, reread everything and correct grammar, write analysis
 
 ## Week 24
 ### 21 Mar 2022
