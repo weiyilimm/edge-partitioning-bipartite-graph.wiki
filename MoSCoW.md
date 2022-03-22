@@ -19,7 +19,6 @@
 ## Could Have
  - [x] Hover effect on the graph node to highlight its edges
  - [x] Hover effect on the legend to highlight edges and nodes
- - [x] Hover effect on the legend to highlight edges and nodes
  - [ ] Interactive scroll animation
  - [ ] A progress bar
 
