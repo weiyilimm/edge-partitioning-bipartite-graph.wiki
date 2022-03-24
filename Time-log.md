@@ -322,6 +322,8 @@
 * *9 hours* Finish background, reread everything and correct grammar, write analysis
 ### 19 Mar 2022
 * *5 hours* Write analysis, create user persona
+### 22 Mar 2022
+* *7 hours* Write user scenarios, and MoSCoW
 
 ## Week 24
 ### 21 Mar 2022
