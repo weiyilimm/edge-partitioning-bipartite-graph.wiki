@@ -322,12 +322,16 @@
 * *9 hours* Finish background, reread everything and correct grammar, write analysis
 ### 19 Mar 2022
 * *5 hours* Write analysis, create user persona
-### 22 Mar 2022
-* *7 hours* Write user scenarios, and MoSCoW
 
 ## Week 24
-### 21 Mar 2022
-* *0.5 hours* Meet Supervisor 
+### 22 Mar 2022
+* *7 hours* Write user scenarios, and MoSCoW
+### 25 Mar 2022
+* *5 hours* Write MoSCoW
+### 26 Mar 2022
+* *4 hours* Write MoSCoW
+### 27 Mar 2022
+* *8 hours* Write design and create flowchart diagram
 
 ## Week 25
 ### 28 Mar 2022
