@@ -332,14 +332,18 @@
 * *4 hours* Write MoSCoW
 ### 27 Mar 2022
 * *8 hours* Write design and create flowchart diagram
+
+## Week 25
 ### 28 Mar 2022
 * *7 hours* Finish algorithm design and create system diagram
 ### 29 Mar 2022
 * *4 hours* Write system design
-
-## Week 25
-### 28 Mar 2022
-* *0.5 hours* Meet Supervisor 
+### 30 Mar 2022
+* *12 hours* Finish system design
+### 31 Mar 2022
+* *10 hours* Write Implementation
+### 1 April 2022
+* *10 hours* Write Implementation
 
 
 
