@@ -344,3 +344,5 @@
 * *10 hours* Write Implementation
 ### 1 April 2022
 * *10 hours* Write Implementation
+### 2 April 2022
+* *7 hours* Finish algorithm in implementation
