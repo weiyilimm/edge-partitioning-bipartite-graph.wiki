@@ -1,7 +1,7 @@
 Edge partitioning is a tutorial-like web application to allow computer science students who have partial knowledge of Algorithms
 and Data Structure to grasp the knowledge about the edge partitioning algorithm.
 
-The web application is hosted on `http://edge-partitioning.herokuapp.com/`
+The web application is hosted on http://edge-partitioning.herokuapp.com/
 
 ## How to run it locally?
 1. Open up a terminal
