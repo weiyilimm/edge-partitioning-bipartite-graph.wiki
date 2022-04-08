@@ -1,12 +1,12 @@
-Welcome to the edge-partitioning-bipartite-graph wiki!
+Edge partitioning is a tutorial-like web application to allow computer science students who have partial knowledge of Algorithms
+and Data Structure to grasp the knowledge about the edge partitioning algorithm.
 
-1. Sign up an account for Heroku
-1. Create an application
-1. Go to the application->resources->Add-ons to find and add Heroku Postgres
-1. After we add the Heroku Postgres,connect our springboot to the Heroku Postgre database instead of local host
-1. Go to Heroku Postgres-> Settings-> View credentials, to get the credentials for Springboot
-1. Copy the credentials to `src->main->resources->application.properties` and change the url, username, password
-1. - Url = jdbc:postgresql://<hostname in Heroku>:<port in Heroku>/<database in Heroku>
-1. - Username = User in Heroku Postgres
-1. - Passsword = password in Heroku Postgres
-1. Run it to test whether it builds successfully 
+The web application is hosted on `http://edge-partitioning.herokuapp.com/`
+
+## How to run it locally?
+1. Open up a terminal
+1. Clone this repository by typing `git clone https://github.com/weiyilimm/edge-partitioning-bipartite-graph.git`
+1. Create a virtual python env by typing `conda create -n yourenvname`
+1. Activate the env by typing `conda activate yourenvname`
+1. Access to the `edge-partitioning-bipartite-graph/webapp/` folder and install the libraries by typing `pip install -r requirements.txt`
+1. 
